@@ -1,0 +1,18 @@
+{
+  "list-post": [
+    {
+      "id": "1",
+      "title": "Bài viết đầu tiên 1",
+      "image": "https://phunugioi.com/wp-content/uploads/2022/11/Hinh-nen-co-Viet-Nam-4k.jpg",
+      "date": "2025-09-18",
+      "status": true
+    },
+    {
+      "id": "2",
+      "title": "Bài viết thứ hai",
+      "image": "https://suachualaptop24h.com/upload_images/images/2024/08/29/hinh-nen-quoc-khanh-2-9-1.png",
+      "date": "2025-09-17",
+      "status": false
+    }
+  ]
+}
